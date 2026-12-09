@@ -4,7 +4,7 @@ An interactive Tableau dashboard that explores Airbnb listings in Seattle: how p
 
 **[View the live interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/abdulrahman.al.allawy/viz/AirBnbFullProject_17968188681900/Dashboard1)**
 
-![Dashboard preview](dashboard.png)
+![Dashboard preview](Dashboard.png)
 
 ## Questions the dashboard answers
 
